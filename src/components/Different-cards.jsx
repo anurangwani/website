@@ -1,4 +1,4 @@
-//4 cards with icon on top and title and description below it
+
 import React from 'react';
 import { Card, Row, Col, Typography } from 'antd';
 import { HomeOutlined, TeamOutlined, SafetyCertificateOutlined, DollarCircleOutlined } from '@ant-design/icons';  
