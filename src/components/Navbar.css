@@ -1,0 +1,51 @@
+.navbar{
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background-color: black;
+    width: 100%;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+}
+.navbar a:hover{
+    background-color: #565353;
+    color: black;
+}
+.navbar .logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar .menu a{
+    border-radius: 4px;
+}
+.navbar .menu a:hover{
+    background-color: #575757;
+    color: white;
+}
+.navbar-links{
+    color:black;
+    display: flex;
+    gap: 15px;
+}
+.hero-section{
+    background: url('../assets/hero.png') no-repeat center center/cover ;
+    background-color: #070707;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.hero-text h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
